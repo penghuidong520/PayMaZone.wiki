@@ -1,4 +1,6 @@
+Welcome to Pamazon
+
 # Home Page
 
-cloneName is a clone of Amazon webpage
-# [MVP List](MVP List)
+- [MVP List](mvp-list)
+- [Schema](schema)
