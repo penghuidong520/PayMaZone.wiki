@@ -4,11 +4,12 @@
 ## 2. User Authentication
 a. Users can create an account, login and log out
 b. Demo login button to try the website without account creation
-3. Cannot add to cart if not logged in 
+c. Cannot add to cart if not logged in 
 
 ## 3. Products home page
 a. Show home page
 b. Have a search bar and nav bar
+c. Able to direct to show page of an item
 
 ## 4. Add Items to cart
 a. Able to add items to cart
