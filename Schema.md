@@ -19,15 +19,25 @@
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `name`            |  text     | not null                  |
+| `name`            |  string   | not null                  |
 | `price`           |  integer  | not null                  |
-| `description`     |  text     | not null                  |
+| `description`     |  string   | not null                  |
 | `provider_id`     |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
 - `provider_id` references `users`
+
+## `comment`
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `user_id`         |  integer  | not null                  |
+| `item_id`         |  integer  | not null                  |
+| `description`     |  string   | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `cart`
 
@@ -42,3 +52,17 @@
 - `user_id` references `users`
 - `item_id` references `item`
 
+## `review`
+
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `user_id`         |  integer  | not null, unique          |
+| `item_id`         |  integer  | not null, unique          |
+| `comment_id`        |  string   |                           |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- `user_id` references `users`
+- `item_id` references `items`
+- `comment_id` references `comments`
