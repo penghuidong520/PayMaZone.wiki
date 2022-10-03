@@ -4,3 +4,4 @@ Welcome to Pamazon
 
 - [MVP List](mvp-list)
 - [Schema](schema)
+- [Sample State](sample-state)
