@@ -17,7 +17,7 @@
 - `has_many comments`
 - `has_many reviews`
 
-## `item`
+## `products`
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
