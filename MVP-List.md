@@ -1,5 +1,7 @@
 # MVP List
 
+PayMaZone is an Amazon clone, it's a web application for online shoppers. Provides featured items and nav bars
+
 ## 1. Hosting on Heroku (1 Day)
 ## 2. User Authentication
 * Users can create an account, login and log out
