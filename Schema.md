@@ -24,12 +24,10 @@
 | `name`            |  string   | not null                  |
 | `price`           |  integer  | not null                  |
 | `description`     |  string   | not null                  |
-| `cart_id`         |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
-- `cart_id` references `cart`
 - `belongs_to cart`
 
 ## `comment`
