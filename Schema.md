@@ -14,6 +14,8 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
+- `has_many comments`
+- `has_many reviews`
 
 ## `item`
 | column name       | data type | details                   |
@@ -22,22 +24,26 @@
 | `name`            |  string   | not null                  |
 | `price`           |  integer  | not null                  |
 | `description`     |  string   | not null                  |
-| `provider_id`     |  string   | not null                  |
+| `cart_id`         |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
-- `provider_id` references `users`
+- `cart_id` references `cart`
+- `belongs_to cart`
 
 ## `comment`
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `user_id`         |  integer  | not null                  |
+| `commenter_id`    |  integer  | not null                  |
 | `item_id`         |  integer  | not null                  |
 | `description`     |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+- `commenter_id` references `users`
+- `item_id` references `items`
 
 ## `cart`
 
@@ -51,6 +57,7 @@
 
 - `user_id` references `users`
 - `item_id` references `item`
+- `has_many items`
 
 ## `review`
 
