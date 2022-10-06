@@ -1,20 +1,20 @@
-## `HTML`
+### `HTML`
 * `GET /` `StaticPagesController#root`
 
-## `Users`
+### `Users`
 * `GET /api/users/:id`
     - User Profile
 * `POST /api/users`
     - Create User Account
-## `Items`
+### `Items`
 * `GET /api/items`
     - Full List of items
 * `GET /api/items/:id`
     - Item show page
-## `Comments`
+### `Comments`
 * `POST /api/comments`
     - Write product review (form maybe ?)
-## `Cart`
+### `Cart`
 * `GET /api/cart`
     - Cart show page, show all items in cart
 * `POST /api/cart`
