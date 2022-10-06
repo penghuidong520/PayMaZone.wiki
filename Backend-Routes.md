@@ -18,5 +18,5 @@
 * `PATCH /api/review/:id` - edit review
 * `DELETE /api/review/:id` - remove review
 ### `Cart`
-* `GET /api/cart` - `Cart show page, show all items in cart`
-* `POST /api/cart` - `Add or Remove Item to cart`
+* `GET /api/cart` - cart show page
+* `POST /api/cart` - add or remove cart
