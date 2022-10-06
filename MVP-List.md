@@ -8,21 +8,21 @@ PayMaZone is an Amazon clone, it's a web application for online shoppers. Provid
 * Demo login button to try the website without account creation
 * Cannot add to cart if not logged in 
 
-## 3. Products home page
-* Show home page
+## 3. Product Listings
+* Show all products
 * Have a search bar and nav bar
 * Able to direct to show page of an item
 
-## 4. Add Items to cart
+## 4. Shopping Cart - CRUD
 * Able to add items to cart
 * Remove items from cart
 
-## 5. Able to write reviews
+## 5. Reviews/Ratings - CRUD
 * rate the product
-* write comments on product
+* write reviews on product
 
-## 6. Have slider of categories
-* render items with selected tag
-* select multiple tags
+## 6. Search
+* have a search bar
+* able to search name
 
 ## 7. Production Readme
