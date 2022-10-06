@@ -1,16 +1,16 @@
 * `/`
-    - home page
+    - `Splash`
 * `/login`
-    - sessionForm
+    - `sessionForm`
 * `/signup`
-    - createForm
+    - `createForm`
 * `/items`
-    - itemIndex
+    - `itemIndex`
 * `/items/:id`
-    - itemShow
+    - `itemShow`
 * `/cart`
-    - cartIndex
+    - `cartIndex`
 * `/comment`
-    - commentForm
+    - `commentForm`
 * `/review`
-    - reviewForm
+    - `reviewForm`
