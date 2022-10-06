@@ -35,13 +35,13 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `user_id`         |  integer  | not null, unique          |
-| `item_id`         |  integer  | not null, unique          |
+| `product_id`         |  integer  | not null, unique          |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - `user_id` references `users`
-- `item_id` references `item`
-- `has_many items`
+- `product_id` references `product`
+- `has_many products`
 
 ## `review`
 
@@ -49,9 +49,9 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `user_id`         |  integer  | not null, unique          |
-| `item_id`         |  integer  | not null, unique          |
+| `product_id`         |  integer  | not null, unique          |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - `user_id` references `users`
-- `item_id` references `items`
+- `product_id` references `products`
