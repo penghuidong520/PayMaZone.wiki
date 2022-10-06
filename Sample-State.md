@@ -4,17 +4,17 @@
         users: {
             1: {
                 id: 1,
-                username: "someone",
+                name: "someone",
                 email: "someone@gmail.com",
             },
             2: {
                 id: 2,
-                username: "other-guy",
+                name: "other-guy",
                 email: "otherguy@gmail.com",
             },
             3: {
                 id: 3,
-                username: "someguy",
+                name: "someguy",
                 email: "someguy@gmail.com",
             }
         },
@@ -58,7 +58,7 @@
                 description: "speaker doesn't need cables"
             }
         },
-        cart_item: {
+        cart: {
             1: {
                 id: 1,
                 user_id: 2,
