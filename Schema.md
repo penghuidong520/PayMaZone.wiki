@@ -15,7 +15,6 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many reviews`
-- `has_many reviews`
 
 ## `products`
 | column name       | data type | details                   |
