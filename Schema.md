@@ -28,7 +28,6 @@
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
-- `belongs_to cart`
 
 ## `comment`
 | column name       | data type | details                   |
