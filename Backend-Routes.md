@@ -1,5 +1,5 @@
 ## `HTML`
-* `GET /` root page
+* `GET /` `StaticPagesController#root`
 
 ## `Users`
 * `GET /api/users/:id`
