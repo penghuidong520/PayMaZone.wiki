@@ -23,10 +23,14 @@
 | `name`            |  string   | not null                  |
 | `price`           |  integer  | not null                  |
 | `description`     |  string   | not null                  |
+| `category`        |  string   | not null, unique true     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
+- index on `category, unique: true, array: true`
+- `has_many comments`
+
 
 ## `cart`
 
