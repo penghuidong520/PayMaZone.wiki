@@ -31,6 +31,32 @@
 - index on `category, unique: true, array: true`
 - `has_many comments`
 
+## `categories`
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `name`            |  string   | not null                  |
+| `product_id`      |  integer  | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- index on `name, unique: scope { :product_id }
+- references on `product_id to_table products`
+- `has_many productTypes`
+- `has_many products`
+
+## `productTypes`
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `product_id`      |  integer   | not null                 |
+| `category_id`     |  integer  | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+- `product_id` references `products`
+- `category_id` references `categories`
+
 
 ## `cart`
 
