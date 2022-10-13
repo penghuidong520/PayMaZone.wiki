@@ -22,7 +22,8 @@
 | `id`              |  integer  | not null, primary key     |
 | `name`            |  string   | not null                  |
 | `price`           |  float    | not null                  |
-| `description`     |  string   | not null                  |
+| `detail`          |   text    | not null                  |
+| `description`     |   text    | not null                  |
 | `review_id`       |  integer  |                           |
 | `category`        |  string   | not null, unique true     |
 | `created_at`      | datetime  | not null                  |
