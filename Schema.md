@@ -23,13 +23,14 @@
 | `name`            |  string   | not null                  |
 | `price`           |  integer  | not null                  |
 | `description`     |  string   | not null                  |
+| `review_id`       |  integer  |                           |
 | `category`        |  string   | not null, unique true     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 - index on `name, unique: true`
 - index on `category, unique: true, array: true`
-- `has_many comments`
+- `has_many reviews`
 
 ## `categories`
 | column name       | data type | details                   |
@@ -64,7 +65,7 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `user_id`         |  integer  | not null, unique          |
-| `product_id`         |  integer  | not null, unique          |
+| `product_id`      |  integer  | not null, unique          |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -78,7 +79,9 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `user_id`         |  integer  | not null, unique          |
-| `product_id`         |  integer  | not null, unique          |
+| `product_id`      |  integer  | not null, unique          |
+| `rating`          |  string   | not null                  |
+| `description`     |   text    | not null                  |   
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
