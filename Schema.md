@@ -21,7 +21,7 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `name`            |  string   | not null                  |
-| `price`           |  integer  | not null                  |
+| `price`           |  float    | not null                  |
 | `description`     |  string   | not null                  |
 | `review_id`       |  integer  |                           |
 | `category`        |  string   | not null, unique true     |
