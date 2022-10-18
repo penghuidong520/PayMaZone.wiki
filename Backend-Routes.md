@@ -10,7 +10,7 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `Products`
+### `products`
 * `GET /api/products` - list of products
 * `GET /api/products/:id` - product show page
 ### `reviews`
