@@ -1,7 +1,7 @@
 Welcome to PayMazone
-
-# Home Page
 [PayMaZone] (https://paymazone.herokuapp.com/category/2)
+# Home Page
+
 - [MVP List](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
