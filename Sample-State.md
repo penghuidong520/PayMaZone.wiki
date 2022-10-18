@@ -19,24 +19,24 @@
             }
         },
         comments: {
-                1: {
-                    id: 1,
-                    user_id: 1,
-                    product_id: 1,
-                    comment: "real good tv, very clear."
-                },
-                2: {
-                    id: 2,
-                    user_id: 2,
-                    product_id: 2,
-                    comment: "this is the SAME AS IPHONE 14 !!"
-                },
-                3: {
-                    id: 3,
-                    user_id: 3,
-                    product_id: 3,
-                    comment: "BUT IT NEEDS BATTERY"
-                }
+            1: {
+                id: 1,
+                user_id: 1,
+                product_id: 1,
+                comment: "real good tv, very clear."
+            },
+            2: {
+                id: 2,
+                user_id: 2,
+                product_id: 2,
+                comment: "this is the SAME AS IPHONE 14 !!"
+            },
+            3: {
+                id: 3,
+                user_id: 3,
+                product_id: 3,
+                comment: "BUT IT NEEDS BATTERY"
+            }
         },
         products: {
             1: {
