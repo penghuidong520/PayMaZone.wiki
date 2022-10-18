@@ -11,7 +11,6 @@
     - `productShow`
 * `/carts`
     - `cartIndex`
-* `/comments`
-    - `commentForm`
+        - `productIndexItem`
 * `/reviews`
     - `reviewForm`
