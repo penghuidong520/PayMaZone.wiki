@@ -11,7 +11,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `Products`
-* `GET /api/products` - list of product
+* `GET /api/products` - list of products
 * `GET /api/products/:id` - product show page
 ### `reviews`
 * `POST /api/reviews/` - create review
