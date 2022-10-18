@@ -22,23 +22,23 @@
                 1: {
                     id: 1,
                     user_id: 1,
-                    item_id: 1,
+                    product_id: 1,
                     comment: "real good tv, very clear."
                 },
                 2: {
                     id: 2,
                     user_id: 2,
-                    item_id: 2,
+                    product_id: 2,
                     comment: "this is the SAME AS IPHONE 14 !!"
                 },
                 3: {
                     id: 3,
                     user_id: 3,
-                    item_id: 3,
+                    product_id: 3,
                     comment: "BUT IT NEEDS BATTERY"
                 }
         },
-        items: {
+        products: {
             1: {
                 id: 1,
                 name: "Smart tv",
@@ -58,43 +58,43 @@
                 description: "speaker doesn't need cables"
             }
         },
-        cart: {
+        carts: {
             1: {
                 id: 1,
                 user_id: 2,
-                item_id: 1,
+                product_id: 1,
                 quantities: 1,
             },
             2: {
                 id: 2,
                 user_id: 1,
-                item_id: 2,
+                product_id: 2,
                 quantities: 1,
             },
             3: {
                 id: 3,
                 user_id: 5,
-                item_id: 3,
+                product_id: 3,
                 quantities: 1,
             }
         },
-        review: {
+        reviews: {
             1: {
                 id: 1,
                 user_id: 1,
-                item_id: 1,
+                product_id: 1,
                 comment_id: 1
             },
             2: {
                 id: 2,
                 user_id: 2,
-                item_id: 3,
+                product_id: 3,
                 comment_id: 2
             },
             3: {
                 id: 3,
                 user_id: 3,
-                item_id: 4,
+                product_id: 4,
                 comment_id: 3
             },
         },
