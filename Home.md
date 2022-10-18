@@ -1,6 +1,6 @@
-Welcome to PayMaZone
+Welcome to [PayMaZone]([PayMaZone] (https://paymazone.herokuapp.com/category/2))
 
-[PayMaZone]([PayMaZone] (https://paymazone.herokuapp.com/category/2))
+
 # Home Page
 
 - [MVP List](mvp-list)
