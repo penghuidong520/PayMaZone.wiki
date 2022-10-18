@@ -14,11 +14,11 @@
 * `GET /api/products` - list of product
 * `GET /api/products/:id` - product show page
 ### `reviews`
-* `POST /api/review/` - create review
-* `PATCH /api/review/:id` - edit review
-* `DELETE /api/review/:id` - remove review
+* `POST /api/reviews/` - create review
+* `PATCH /api/reviews/:id` - edit review
+* `DELETE /api/reviews/:id` - remove review
 ### `carts`
-* `GET /api/cart` - cart show page
-* `POST /api/cart` - add or remove cart
-* `PATCH /api/cart/:id` - edit cart
-* `DELETE /api/cart/:id` - remove cart
+* `GET /api/carts` - cart show page
+* `POST /api/carts` - add or remove cart
+* `PATCH /api/carts/:id` - edit cart
+* `DELETE /api/carts/:id` - remove cart
