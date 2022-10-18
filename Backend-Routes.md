@@ -13,10 +13,12 @@
 ### `Products`
 * `GET /api/products` - list of product
 * `GET /api/products/:id` - product show page
-### `Reviews`
+### `reviews`
 * `POST /api/review/` - create review
 * `PATCH /api/review/:id` - edit review
 * `DELETE /api/review/:id` - remove review
-### `Cart`
+### `carts`
 * `GET /api/cart` - cart show page
 * `POST /api/cart` - add or remove cart
+* `PATCH /api/cart/:id` - edit cart
+* `DELETE /api/cart/:id`
