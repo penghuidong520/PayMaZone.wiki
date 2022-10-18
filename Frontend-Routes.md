@@ -12,5 +12,15 @@
 * `/carts`
     - `cartIndex`
         - `productIndexItem`
+* `/carts/:id/edit`
+    - `cartIndex`
+        - `productIndexItem`
+* `/carts/:id/delete`
+    - `cartIndex`
+        - `productIndexItem`
 * `/reviews`
     - `reviewForm`
+    - `commentForm`
+* `/reviews/:id/edit`
+    - `reviewForm`
+    - `commentForm`
