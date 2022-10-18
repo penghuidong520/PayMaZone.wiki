@@ -21,4 +21,4 @@
 * `GET /api/cart` - cart show page
 * `POST /api/cart` - add or remove cart
 * `PATCH /api/cart/:id` - edit cart
-* `DELETE /api/cart/:id`
+* `DELETE /api/cart/:id` - remove cart
