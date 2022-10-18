@@ -4,7 +4,7 @@
 ## API Endpoints(BackEnd)
 
 ### `users`
-* `GET /api/users/:id` - user Profile
+* `GET /api/users/:id` - user profile
 * `POST /api/users` - create user
 
 ### `session`
