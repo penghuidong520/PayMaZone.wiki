@@ -4,13 +4,14 @@
     - `sessionForm`
 * `/signup`
     - `createForm`
-* `/items`
-    - `itemIndex`
-* `/items/:id`
-    - `itemShow`
-* `/cart`
+* `/products`
+    - `productIndex`
+        - `/productIndexItem`
+* `/products/:id`
+    - `productShow`
+* `/carts`
     - `cartIndex`
-* `/comment`
+* `/comments`
     - `commentForm`
-* `/review`
+* `/reviews`
     - `reviewForm`
