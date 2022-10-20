@@ -1,4 +1,4 @@
-[PayMaZone](https://paymazone.herokuapp.com/)Welcome to [PayMaZone](https://paymazone.herokuapp.com/)
+Welcome to [PayMaZone](https://paymazone.herokuapp.com/)
 
 
 # Home Page
